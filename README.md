@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/version-v0.1.0-orange?style=flat-square" />
+  <img src="https://img.shields.io/pypi/v/lethe-fuzz?style=flat-square&color=orange" />
   <img src="https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square" />
   <img src="https://img.shields.io/badge/tests-46%20passing-brightgreen?style=flat-square" />
   <img src="https://img.shields.io/badge/CI-GitHub%20Actions-blue?style=flat-square" />
@@ -41,13 +41,19 @@ Most adversarial NLP tools target the model. Lethe targets the layer that's supp
 ## Installation
 
 ```bash
+pip install lethe-fuzz
+
+# Optional adapters
+pip install "lethe-fuzz[llm-guard]"    # LLM Guard (protectai)
+pip install "lethe-fuzz[guardrails]"   # Guardrails AI
+```
+
+Or from source:
+
+```bash
 git clone https://github.com/AaditPani-RVU/lethe
 cd lethe
 pip install -e .
-
-# Optional adapters
-pip install -e ".[llm-guard]"     # LLM Guard (protectai)
-pip install -e ".[guardrails]"    # Guardrails AI
 ```
 
 ---
